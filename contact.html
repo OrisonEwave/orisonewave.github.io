@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Richard Charles Boxley</title>
+  <meta name="description" content="Contact Richard Charles Boxley for enquiries and collaborations.">
+  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="all_wrap">
+  <header>
+    <nav id="header_nav" aria-label="Main navigation">
+      <ul id="menu">
+        <li><a href="/">About</a></li>
+        <li><a href="/signals.html">Signals</a></li>
+        <li><a href="/irl.html">IRL</a></li>
+        <li><a href="/contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <p>For enquiries, collaborations and other correspondence:</p>
+    <p><a id="contact-email"></a><noscript>Please enable JavaScript to view the email address, or use the links below.</noscript></p>
+    <script>
+      const address = ['hello', 'justrichardcharles', 'com'];
+      const email = address[0] + String.fromCharCode(64) + address.slice(1).join('.');
+      const link = document.getElementById('contact-email');
+      link.textContent = email;
+      link.href = 'mailto:' + email;
+    </script>
+  </main>
+  <footer>
+    <nav id="footer_nav" aria-label="External links">
+      <ul id="social_menu">
+        <li><a href="https://richardcharlesboxley.bandcamp.com/" target="_blank" rel="noopener">Bandcamp</a></li>
+        <li><a href="https://www.youtube.com/@justrichardcharles" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.patreon.com/justrichardcharles" target="_blank" rel="noopener">Patreon</a></li>
+        <li><a href="https://linktr.ee/justrichardcharles" target="_blank" rel="noopener">Linktree</a></li>
+      </ul>
+    </nav>
+    <p style="font-size:9px;color:#77776e;margin:12px 0 0;max-width:none;">Web design by Chopstick Media · © <span id="copyright-year">2026</span> Richard Charles Boxley</p>
+    <script>document.getElementById('copyright-year').textContent = new Date().getFullYear();</script>
+  </footer>
+</div>
+</body>
+</html>
