@@ -1,11 +1,11 @@
 /* Digital notebook */
-:root { color-scheme: light; --paper:#fffff8; --ink:#292923; --link:#303f80; --rule:#aaa79c; }
+:root { color-scheme: light; --paper:#fffff8; --ink:#292923; --link:#19499e; --rule:#aaa79c; }
 * { box-sizing:border-box; }
 body { margin:0; background:var(--paper); color:var(--ink); font: 16px/1.65 "Courier Prime","Courier New",monospace; }
 #all_wrap { max-width:760px; margin:0 auto; padding:32px 24px; min-height:100vh; display:flex; flex-direction:column; }
 header { border-bottom:1px solid var(--rule); padding-bottom:16px; }
 #menu,#social_menu { list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:8px 22px; }
-#menu a { color:var(--ink); font-weight:normal; text-decoration:none; }
+#menu a { color:var(--link); font-weight:normal; text-decoration:none; }
 #menu a:hover,#menu a[aria-current="page"] { text-decoration:underline; text-underline-offset:4px; }
 a { color:var(--link); text-underline-offset:3px; }
 a:visited { color:#65517c; }
@@ -19,7 +19,7 @@ p { max-width:65ch; margin:0 0 1.2em; }
 img { max-width:100%; height:auto; }
 footer { margin-top:auto; border-top:1px solid var(--rule); padding-top:16px; font-size:13px; }
 #social_menu { gap:6px 16px; }
-#social_menu a { color:#55554c; }
+#social_menu a { color:var(--link); }
 .updated { color:#666459; font-size:13px; margin-top:40px; }
 @media(max-width:480px) { #all_wrap { padding:24px 18px; } #menu { gap:8px 15px; } main,#about { padding:36px 0; } }
 
