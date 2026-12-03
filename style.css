@@ -22,3 +22,6 @@ footer { margin-top:auto; border-top:1px solid var(--rule); padding-top:16px; fo
 #social_menu a { color:#55554c; }
 .updated { color:#666459; font-size:13px; margin-top:40px; }
 @media(max-width:480px) { #all_wrap { padding:24px 18px; } #menu { gap:8px 15px; } main,#about { padding:36px 0; } }
+
+/* Link hover colour */
+a:hover,#menu a:hover,#social_menu a:hover { color:#5fa5df; }
