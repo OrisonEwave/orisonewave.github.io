@@ -41,7 +41,7 @@
           const end = next ? details.scrollHeight : summary.getBoundingClientRect().height;
           details.style.overflow = 'hidden';
           animation = details.animate([{height: start + 'px'}, {height: end + 'px'}], {
-            duration: 250, easing: 'ease-in-out', fill: 'both'
+            duration: Math.min(750, Math.max(400, Math.abs(end - start) * 2)), easing: 'ease-in-out', fill: 'both'
           });
           animation.onfinish = () => {
             details.open = targetOpen;
