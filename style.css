@@ -25,3 +25,6 @@ footer { margin-top:auto; border-top:1px solid var(--rule); padding-top:16px; fo
 
 /* Link hover colour */
 a:hover,#menu a:hover,#social_menu a:hover { color:#5fa5df; }
+
+/* External footer links */
+#social_menu a[target="_blank"]::after { content: "\00a0↗"; font-size:0.85em; }
